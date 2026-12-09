@@ -2,6 +2,10 @@
 
 I build **zero-dependency security & context-budget DevTools for AI coding agents** (Claude Code, Codex, Cursor, Gemini CLI, MCP servers, and Agent Skills) and contribute surgical, test-verified bug fixes across open-source AI agent & MCP ecosystems.
 
+### Flagship Project
+
+- **[`session-loom`](https://github.com/lostxiaoq/session-loom)** ([Live Browser Demo](https://lostxiaoq.github.io/session-loom/)) — `git blame` tells you *who*; `session-loom` tells you *why*. Zero-dependency local archive, 30-day Claude purge shield, cross-agent file blame, deterministic `AGENTS.md` distiller, FTS5/CJK search & MCP server across **10 AI coding agents**.
+
 ---
 
 ## 🛠️ Zero-Dependency AI Agent DevTools Suite
